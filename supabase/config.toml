@@ -1,0 +1,19 @@
+project_id = "mwqxmwnmzlcdbkilwcza"
+
+[functions.symptom-checker]
+verify_jwt = false
+
+[functions.analyze-prescription]
+verify_jwt = false
+
+[functions.send-order-notification]
+verify_jwt = true
+
+[functions.first-aid-chat]
+verify_jwt = false
+
+[functions.raksha-chat]
+verify_jwt = false
+
+[functions.emergency-assistant]
+verify_jwt = false
